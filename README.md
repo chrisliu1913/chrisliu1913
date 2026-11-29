@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Chris 👋
 
-<!--
-**chrisliu1913/chrisliu1913** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a middle schooler learning to code by building one web project a week. I'm interested in math, AI, and coding. When I'm away from the computer, I play soccer, viola, and Geometry Dash.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[launchpad](https://github.com/chrisliu1913/launchpad):** Week 1: a personal dashboard homepage, in progress.
+- **[Geometry_Tutor](https://github.com/chrisliu1913/Geometry_Tutor):** Daily geometry practice questions.
+- **[jump_game](https://github.com/chrisliu1913/jump_game):** An HTML jump game.
+- **[Ecosystem_Project](https://github.com/chrisliu1913/Ecosystem_Project):** A summary of the ecosystem and biodiversity of a man-made national park, featuring Gateway Arch National Park.
+
+## What I'm learning
+
+HTML, CSS, JavaScript, Git & GitHub, and Python.
+
+## Currently working on
+
+Weekly coding projects, starting with Launchpad.
+
+Thanks for stopping by!
