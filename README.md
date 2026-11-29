@@ -6,7 +6,7 @@ I'm a middle schooler learning to code by building one web project a week. I'm i
 
 - **[launchpad](https://github.com/chrisliu1913/launchpad):** Week 1: a personal dashboard homepage, in progress.
 - **[Geometry_Tutor](https://github.com/chrisliu1913/Geometry_Tutor):** Daily geometry practice questions.
-- **[jump_game](https://github.com/chrisliu1913/jump_game):** An HTML jump game.
+- **[jump_game](https://github.com/chrisliu1913/jump_game):** My Geometry Dash practice lol
 - **[Ecosystem_Project](https://github.com/chrisliu1913/Ecosystem_Project):** A summary of the ecosystem and biodiversity of a man-made national park, featuring Gateway Arch National Park.
 
 ## What I'm learning
